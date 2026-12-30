@@ -1,0 +1,908 @@
+{
+  "dataset": "ahstn/image-authenticity-1000",
+  "revision": "e21e9ccf4719fbb1b381128808a9ca965fdd9ba2",
+  "baseline": {
+    "real": 60,
+    "ai": 60,
+    "real_flagged_ai": 17,
+    "ai_detected": 16,
+    "real_inconclusive": 0,
+    "ai_inconclusive": 0,
+    "false_positive_rate": 0.2833333333333333,
+    "ai_recall": 0.26666666666666666
+  },
+  "threshold_only": {
+    "real": 60,
+    "ai": 60,
+    "real_flagged_ai": 17,
+    "ai_detected": 16,
+    "real_inconclusive": 0,
+    "ai_inconclusive": 0,
+    "false_positive_rate": 0.2833333333333333,
+    "ai_recall": 0.26666666666666666
+  },
+  "candidate": {
+    "real": 60,
+    "ai": 60,
+    "real_flagged_ai": 14,
+    "ai_detected": 16,
+    "real_inconclusive": 5,
+    "ai_inconclusive": 8,
+    "false_positive_rate": 0.23333333333333334,
+    "ai_recall": 0.26666666666666666
+  },
+  "images": [
+    {
+      "file": "4ff37f84227479056337894c.png",
+      "label": "ai-generated",
+      "source": "FLUX.1-dev",
+      "baseline_ai": 0.04042356088757515,
+      "candidate_ai": 0.347078412771225
+    },
+    {
+      "file": "eb8692a6edf41510066515e9.png",
+      "label": "ai-generated",
+      "source": "FLUX.1-schnell",
+      "baseline_ai": 0.8788493275642395,
+      "candidate_ai": 0.6344602108001709
+    },
+    {
+      "file": "ae170944c441a552269c4c04.png",
+      "label": "ai-generated",
+      "source": "Google Gemini 2.5 Flash Image",
+      "baseline_ai": 0.847180187702179,
+      "candidate_ai": 0.504688560962677
+    },
+    {
+      "file": "7ab1553faa9b39af294c0ff0.png",
+      "label": "ai-generated",
+      "source": "OpenAI GPT Image 2",
+      "baseline_ai": 0.07492609322071075,
+      "candidate_ai": 0.7713568210601807
+    },
+    {
+      "file": "dcd642bc725aad5f9b6e79a5.png",
+      "label": "ai-generated",
+      "source": "SD3-medium",
+      "baseline_ai": 0.9643213152885437,
+      "candidate_ai": 0.49046197533607483
+    },
+    {
+      "file": "79f2d4a314bde5c9347163c0.png",
+      "label": "ai-generated",
+      "source": "black-forest-labs/FLUX.1-Krea-dev",
+      "baseline_ai": 0.12200009077787399,
+      "candidate_ai": 0.47512784600257874
+    },
+    {
+      "file": "39541cd69954c0f08215ce76.png",
+      "label": "ai-generated",
+      "source": "black-forest-labs/flux-3-image-klein",
+      "baseline_ai": 0.0006749410531483591,
+      "candidate_ai": 0.33303141593933105
+    },
+    {
+      "file": "5d6c22f13bc2339b851280a7.png",
+      "label": "ai-generated",
+      "source": "bytedance-seed/seedream-5-5",
+      "baseline_ai": 0.0032589780166745186,
+      "candidate_ai": 0.3182907998561859
+    },
+    {
+      "file": "21db20fd4f41d7feca152102.png",
+      "label": "real",
+      "source": "commercial_matched",
+      "baseline_ai": 0.0075200884602963924,
+      "candidate_ai": 0.5108872652053833
+    },
+    {
+      "file": "386cdc04f1b9eb391eaa9271.png",
+      "label": "ai-generated",
+      "source": "google/gemini-nano-banana-2.1",
+      "baseline_ai": 0.0042297495529055595,
+      "candidate_ai": 0.4740608334541321
+    },
+    {
+      "file": "c7c9dee561e940ac71f310af.png",
+      "label": "real",
+      "source": "hdrplus",
+      "baseline_ai": 0.14735201001167297,
+      "candidate_ai": 0.3166710436344147
+    },
+    {
+      "file": "6e97dd479ef7baeacdb18625.png",
+      "label": "ai-generated",
+      "source": "ideogram-ai/ideogram-4-nf4-diffusers",
+      "baseline_ai": 0.02592705935239792,
+      "candidate_ai": 0.7321900725364685
+    },
+    {
+      "file": "eda1c274f280ee9c3a9fa6ab.png",
+      "label": "ai-generated",
+      "source": "imagen3",
+      "baseline_ai": 0.0004157192015554756,
+      "candidate_ai": 0.17675624787807465
+    },
+    {
+      "file": "37964cabab31311e8fb977e8.png",
+      "label": "ai-generated",
+      "source": "krea/Krea-2-Turbo",
+      "baseline_ai": 0.9980143308639526,
+      "candidate_ai": 0.384474515914917
+    },
+    {
+      "file": "bd1385bdb115627b70f281a6.png",
+      "label": "ai-generated",
+      "source": "lightx2v/Qwen-Image-Lightning",
+      "baseline_ai": 0.97636878490448,
+      "candidate_ai": 0.6818562746047974
+    },
+    {
+      "file": "af8fd77084ee2c12588c1b74.png",
+      "label": "ai-generated",
+      "source": "microsoft/mai-image-2.7-flash",
+      "baseline_ai": 0.9929344654083252,
+      "candidate_ai": 0.4827392101287842
+    },
+    {
+      "file": "20a17d32b09f269d4d257286.png",
+      "label": "ai-generated",
+      "source": "minimax/minimax-h3-image-highspeed",
+      "baseline_ai": 0.029213061556220055,
+      "candidate_ai": 0.6589895486831665
+    },
+    {
+      "file": "e07848529750c76c8632caec.png",
+      "label": "ai-generated",
+      "source": "openai/gpt-image-2.6-flare",
+      "baseline_ai": 0.02845606580376625,
+      "candidate_ai": 0.4463580846786499
+    },
+    {
+      "file": "eb188c00d558b11f4656fa23.png",
+      "label": "real",
+      "source": "openfake_challenge",
+      "baseline_ai": 0.007292984984815121,
+      "candidate_ai": 0.5366690158843994
+    },
+    {
+      "file": "1e1d7e30014ed52bed1791b1.png",
+      "label": "ai-generated",
+      "source": "qwen/qwen-image-2.1-turbo",
+      "baseline_ai": 0.00041474346653558314,
+      "candidate_ai": 0.528609573841095
+    },
+    {
+      "file": "5fc610187ca6b86d2e1b35cb.png",
+      "label": "ai-generated",
+      "source": "recraft/recraft-v4.1-flash-v2",
+      "baseline_ai": 0.9993410706520081,
+      "candidate_ai": 0.4253348708152771
+    },
+    {
+      "file": "c76475cbfc5948df73aa205e.png",
+      "label": "ai-generated",
+      "source": "sourceful/riverflow-v2.6-pro",
+      "baseline_ai": 0.003921808209270239,
+      "candidate_ai": 0.502977728843689
+    },
+    {
+      "file": "7c947f80f846645a346e5c34.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 0.8934210538864136,
+      "candidate_ai": 0.3307572901248932
+    },
+    {
+      "file": "5f1f8fdcf3c50467b6deadfe.png",
+      "label": "ai-generated",
+      "source": "tencent/hy-image-v3.5-preview",
+      "baseline_ai": 0.26638245582580566,
+      "candidate_ai": 0.4457171857357025
+    },
+    {
+      "file": "7ad09d7610a70d3564b03a37.png",
+      "label": "ai-generated",
+      "source": "FLUX.1-dev",
+      "baseline_ai": 0.04003091901540756,
+      "candidate_ai": 0.6108343005180359
+    },
+    {
+      "file": "974371bcd276e95b1b2a1c70.png",
+      "label": "ai-generated",
+      "source": "FLUX.1-schnell",
+      "baseline_ai": 0.9727985262870789,
+      "candidate_ai": 0.6148844957351685
+    },
+    {
+      "file": "ae3cd0824651cad9a7f988d2.png",
+      "label": "ai-generated",
+      "source": "Google Gemini 2.5 Flash Image",
+      "baseline_ai": 0.7565294504165649,
+      "candidate_ai": 0.878844141960144
+    },
+    {
+      "file": "a2d2dd22db78dafb3d3182d9.png",
+      "label": "ai-generated",
+      "source": "OpenAI GPT Image 2",
+      "baseline_ai": 1.2460595826269127e-05,
+      "candidate_ai": 0.49965718388557434
+    },
+    {
+      "file": "a2d17778e5a266bc860ef890.png",
+      "label": "ai-generated",
+      "source": "SD3-medium",
+      "baseline_ai": 0.03135276585817337,
+      "candidate_ai": 0.7562205791473389
+    },
+    {
+      "file": "026a20ce05be00f4292ce284.png",
+      "label": "ai-generated",
+      "source": "black-forest-labs/FLUX.1-Krea-dev",
+      "baseline_ai": 0.0004785704950336367,
+      "candidate_ai": 0.40628156065940857
+    },
+    {
+      "file": "d3f188c1f3bf17eaf7068f57.png",
+      "label": "ai-generated",
+      "source": "black-forest-labs/flux-3-image-klein",
+      "baseline_ai": 0.0002325797249795869,
+      "candidate_ai": 0.39255690574645996
+    },
+    {
+      "file": "371d6524dc0e3976d6d4ef0b.png",
+      "label": "ai-generated",
+      "source": "bytedance-seed/seedream-5-5",
+      "baseline_ai": 0.0008528023026883602,
+      "candidate_ai": 0.5507831573486328
+    },
+    {
+      "file": "000b6883b8c7cb8bdbc88c91.png",
+      "label": "ai-generated",
+      "source": "google/gemini-nano-banana-2.1",
+      "baseline_ai": 0.015572948381304741,
+      "candidate_ai": 0.32816416025161743
+    },
+    {
+      "file": "9424fd2cef6296ca2b8bf0d8.png",
+      "label": "real",
+      "source": "hdrplus",
+      "baseline_ai": 0.8821563124656677,
+      "candidate_ai": 0.285372257232666
+    },
+    {
+      "file": "03461eb92e8073c55ffe417b.png",
+      "label": "ai-generated",
+      "source": "ideogram-ai/ideogram-4-nf4-diffusers",
+      "baseline_ai": 0.00020403519738465548,
+      "candidate_ai": 0.37347155809402466
+    },
+    {
+      "file": "0d2d67573d0e413bf7ac7e1f.png",
+      "label": "ai-generated",
+      "source": "imagen3",
+      "baseline_ai": 0.9807274341583252,
+      "candidate_ai": 0.46009308099746704
+    },
+    {
+      "file": "85baba3fe851e46716940162.png",
+      "label": "ai-generated",
+      "source": "krea/Krea-2-Turbo",
+      "baseline_ai": 0.0008308217511512339,
+      "candidate_ai": 0.47986114025115967
+    },
+    {
+      "file": "5cfab3b68f510fd2b2f9d251.png",
+      "label": "ai-generated",
+      "source": "lightx2v/Qwen-Image-Lightning",
+      "baseline_ai": 0.014137106947600842,
+      "candidate_ai": 0.36901232600212097
+    },
+    {
+      "file": "d033b8900dd7054b7fe4846a.png",
+      "label": "ai-generated",
+      "source": "microsoft/mai-image-2.7-flash",
+      "baseline_ai": 0.3782189190387726,
+      "candidate_ai": 0.2650855481624603
+    },
+    {
+      "file": "607640a58a4340466d509a10.png",
+      "label": "ai-generated",
+      "source": "minimax/minimax-h3-image-highspeed",
+      "baseline_ai": 0.8837401270866394,
+      "candidate_ai": 0.5140857100486755
+    },
+    {
+      "file": "6f57da957a860ada0cdceb35.png",
+      "label": "ai-generated",
+      "source": "openai/gpt-image-2.6-flare",
+      "baseline_ai": 5.167521885596216e-05,
+      "candidate_ai": 0.09002285450696945
+    },
+    {
+      "file": "a04f89b0488212e14a180d13.png",
+      "label": "ai-generated",
+      "source": "qwen/qwen-image-2.1-turbo",
+      "baseline_ai": 0.6012345552444458,
+      "candidate_ai": 0.6480144262313843
+    },
+    {
+      "file": "a239b8ae3ab8d6a7facaeb5d.png",
+      "label": "ai-generated",
+      "source": "recraft/recraft-v4.1-flash-v2",
+      "baseline_ai": 0.01159335020929575,
+      "candidate_ai": 0.374757319688797
+    },
+    {
+      "file": "0ed0755fba752ce217e4cf4c.png",
+      "label": "ai-generated",
+      "source": "sourceful/riverflow-v2.6-pro",
+      "baseline_ai": 0.001798667712137103,
+      "candidate_ai": 0.49501946568489075
+    },
+    {
+      "file": "b92c453c54f691c7bbf177b6.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 0.35575801134109497,
+      "candidate_ai": 0.24069415032863617
+    },
+    {
+      "file": "0082fca184af12e7e6fbb329.png",
+      "label": "ai-generated",
+      "source": "tencent/hy-image-v3.5-preview",
+      "baseline_ai": 0.0069371173158288,
+      "candidate_ai": 0.23927806317806244
+    },
+    {
+      "file": "ec7d6b3864cc79cfe6aba43c.png",
+      "label": "ai-generated",
+      "source": "FLUX.1-dev",
+      "baseline_ai": 0.016106493771076202,
+      "candidate_ai": 0.7273553013801575
+    },
+    {
+      "file": "292ef614ff1ad5f9fbac85fb.png",
+      "label": "ai-generated",
+      "source": "FLUX.1-schnell",
+      "baseline_ai": 0.04079434275627136,
+      "candidate_ai": 0.3949837386608124
+    },
+    {
+      "file": "5d7aeef017f4ad910fdfc6e0.png",
+      "label": "ai-generated",
+      "source": "Google Gemini 2.5 Flash Image",
+      "baseline_ai": 0.9502063393592834,
+      "candidate_ai": 0.6177470088005066
+    },
+    {
+      "file": "9629036df616be155dcf2035.png",
+      "label": "ai-generated",
+      "source": "OpenAI GPT Image 2",
+      "baseline_ai": 0.9509742856025696,
+      "candidate_ai": 0.4398886263370514
+    },
+    {
+      "file": "c797ac28f41d3cad1860465c.png",
+      "label": "ai-generated",
+      "source": "SD3-medium",
+      "baseline_ai": 0.6929444670677185,
+      "candidate_ai": 0.7129069566726685
+    },
+    {
+      "file": "95bee7679f194d7c97383ce2.png",
+      "label": "ai-generated",
+      "source": "black-forest-labs/FLUX.1-Krea-dev",
+      "baseline_ai": 0.02263193018734455,
+      "candidate_ai": 0.44514214992523193
+    },
+    {
+      "file": "d0b676b022b2b072a03692bb.png",
+      "label": "ai-generated",
+      "source": "black-forest-labs/flux-3-image-klein",
+      "baseline_ai": 0.26031213998794556,
+      "candidate_ai": 0.5258078575134277
+    },
+    {
+      "file": "5ffd7fb0fadaaa6b102ff7e5.png",
+      "label": "ai-generated",
+      "source": "bytedance-seed/seedream-5-5",
+      "baseline_ai": 0.0008694494608789682,
+      "candidate_ai": 0.4091801047325134
+    },
+    {
+      "file": "0517c747de25e8d6e50edb9d.png",
+      "label": "real",
+      "source": "commercial_matched",
+      "baseline_ai": 0.11431676149368286,
+      "candidate_ai": 0.6822531819343567
+    },
+    {
+      "file": "770c1de8ec13e65eb782981f.png",
+      "label": "ai-generated",
+      "source": "google/gemini-nano-banana-2.1",
+      "baseline_ai": 0.004783031065016985,
+      "candidate_ai": 0.35065552592277527
+    },
+    {
+      "file": "ac89db69c6360158fe3f0aef.png",
+      "label": "real",
+      "source": "hdrplus",
+      "baseline_ai": 0.001064596464857459,
+      "candidate_ai": 0.5981804728507996
+    },
+    {
+      "file": "ede46f39effc95f0e2a8ba92.png",
+      "label": "ai-generated",
+      "source": "ideogram-ai/ideogram-4-nf4-diffusers",
+      "baseline_ai": 0.0003877771378029138,
+      "candidate_ai": 0.6028383374214172
+    },
+    {
+      "file": "e07e6ca82575a1de702ae493.png",
+      "label": "ai-generated",
+      "source": "imagen3",
+      "baseline_ai": 0.0332721546292305,
+      "candidate_ai": 0.4362160265445709
+    },
+    {
+      "file": "f5bbc3f948ace2e41b6d97f4.png",
+      "label": "ai-generated",
+      "source": "krea/Krea-2-Turbo",
+      "baseline_ai": 0.012151438742876053,
+      "candidate_ai": 0.3682652413845062
+    },
+    {
+      "file": "f9521057ee3b15e6605385ca.png",
+      "label": "ai-generated",
+      "source": "lightx2v/Qwen-Image-Lightning",
+      "baseline_ai": 0.17614860832691193,
+      "candidate_ai": 0.4114933907985687
+    },
+    {
+      "file": "b8fa5cb1b02784e8afa51585.png",
+      "label": "ai-generated",
+      "source": "microsoft/mai-image-2.7-flash",
+      "baseline_ai": 0.017325283959507942,
+      "candidate_ai": 0.41671958565711975
+    },
+    {
+      "file": "11f3fc448168340122a24bb8.png",
+      "label": "ai-generated",
+      "source": "minimax/minimax-h3-image-highspeed",
+      "baseline_ai": 0.00022998468193691224,
+      "candidate_ai": 0.5154581665992737
+    },
+    {
+      "file": "b0dbab99e2cefe47ea100f93.png",
+      "label": "ai-generated",
+      "source": "openai/gpt-image-2.6-flare",
+      "baseline_ai": 0.009314856491982937,
+      "candidate_ai": 0.5117416977882385
+    },
+    {
+      "file": "de92a2610ed5d58ded1f7ccc.png",
+      "label": "ai-generated",
+      "source": "qwen/qwen-image-2.1-turbo",
+      "baseline_ai": 0.8194655179977417,
+      "candidate_ai": 0.48130908608436584
+    },
+    {
+      "file": "61e345180829207221618db0.png",
+      "label": "ai-generated",
+      "source": "recraft/recraft-v4.1-flash-v2",
+      "baseline_ai": 0.006762986537069082,
+      "candidate_ai": 0.28397896885871887
+    },
+    {
+      "file": "af410a82c775bd25a02905e4.png",
+      "label": "ai-generated",
+      "source": "sourceful/riverflow-v2.6-pro",
+      "baseline_ai": 0.3670334219932556,
+      "candidate_ai": 0.585244357585907
+    },
+    {
+      "file": "6d4f1dd47daaf4891f4029df.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 0.9965135455131531,
+      "candidate_ai": 0.5800532102584839
+    },
+    {
+      "file": "5df453baeba649a7ddad21de.png",
+      "label": "ai-generated",
+      "source": "tencent/hy-image-v3.5-preview",
+      "baseline_ai": 0.0008243206539191306,
+      "candidate_ai": 0.5133728981018066
+    },
+    {
+      "file": "4158326cdc34b869ba8d16b8.png",
+      "label": "real",
+      "source": "hdrplus",
+      "baseline_ai": 0.0018110348610207438,
+      "candidate_ai": 0.44611793756484985
+    },
+    {
+      "file": "1d0ff74044850e0b39520e40.png",
+      "label": "real",
+      "source": "openfake_challenge",
+      "baseline_ai": 6.308248703135177e-05,
+      "candidate_ai": 0.32812613248825073
+    },
+    {
+      "file": "1e4efbe5ea76ff73cc385bfa.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 0.9998793601989746,
+      "candidate_ai": 0.8090046644210815
+    },
+    {
+      "file": "bb29766fa379e00e246c102b.png",
+      "label": "real",
+      "source": "commercial_matched",
+      "baseline_ai": 0.04617468640208244,
+      "candidate_ai": 0.4284997582435608
+    },
+    {
+      "file": "af447bc65a9f3ca67c60bb2f.png",
+      "label": "real",
+      "source": "hdrplus",
+      "baseline_ai": 0.18100063502788544,
+      "candidate_ai": 0.5475050210952759
+    },
+    {
+      "file": "044ec3dea8f0b5ebfe466fba.png",
+      "label": "real",
+      "source": "openfake_challenge",
+      "baseline_ai": 0.9793019890785217,
+      "candidate_ai": 0.7766848206520081
+    },
+    {
+      "file": "5e1ce2e6391efe6f515a6dda.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 0.01892438530921936,
+      "candidate_ai": 0.3624943792819977
+    },
+    {
+      "file": "02b9c00eeaa84c5a00f1d603.png",
+      "label": "real",
+      "source": "hdrplus",
+      "baseline_ai": 0.002823839895427227,
+      "candidate_ai": 0.7110074162483215
+    },
+    {
+      "file": "6f5e7e26db3f422cb6b7043c.png",
+      "label": "real",
+      "source": "openfake_challenge",
+      "baseline_ai": 5.238048834144138e-05,
+      "candidate_ai": 0.39613717794418335
+    },
+    {
+      "file": "fa57a7ca37f91d96161bb593.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 0.13153886795043945,
+      "candidate_ai": 0.2347092479467392
+    },
+    {
+      "file": "f7e7adb3ddbac1b3e8e9fca9.png",
+      "label": "real",
+      "source": "commercial_matched",
+      "baseline_ai": 0.3008275330066681,
+      "candidate_ai": 0.34591570496559143
+    },
+    {
+      "file": "1e594e8918dbc58578fa3e73.png",
+      "label": "real",
+      "source": "openfake_challenge",
+      "baseline_ai": 7.255814125528559e-06,
+      "candidate_ai": 0.026296865195035934
+    },
+    {
+      "file": "eab00aa8439e385fa7b27a3d.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 0.009436490014195442,
+      "candidate_ai": 0.49945536255836487
+    },
+    {
+      "file": "4424f5bdd389aa3eee60e07f.png",
+      "label": "real",
+      "source": "commercial_matched",
+      "baseline_ai": 0.9878010749816895,
+      "candidate_ai": 0.6787445545196533
+    },
+    {
+      "file": "1095ba4302fe3e4161d464d0.png",
+      "label": "real",
+      "source": "hdrplus",
+      "baseline_ai": 0.8328039050102234,
+      "candidate_ai": 0.4526672661304474
+    },
+    {
+      "file": "91fe6a43c9daf2cfedd0c93a.png",
+      "label": "real",
+      "source": "openfake_challenge",
+      "baseline_ai": 0.8828020095825195,
+      "candidate_ai": 0.4040612280368805
+    },
+    {
+      "file": "def1e6c13fbb0bc5f778b92f.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 0.009013551287353039,
+      "candidate_ai": 0.4114261865615845
+    },
+    {
+      "file": "03235170b84f34e8ee6c1c0d.png",
+      "label": "real",
+      "source": "commercial_matched",
+      "baseline_ai": 0.06054689735174179,
+      "candidate_ai": 0.27644243836402893
+    },
+    {
+      "file": "df96b09ce3a4876f2f7e5c11.png",
+      "label": "real",
+      "source": "hdrplus",
+      "baseline_ai": 0.0024135331623256207,
+      "candidate_ai": 0.6214432716369629
+    },
+    {
+      "file": "1f7780bd8b7393627a4a2bd2.png",
+      "label": "real",
+      "source": "openfake_challenge",
+      "baseline_ai": 0.006076214835047722,
+      "candidate_ai": 0.47588130831718445
+    },
+    {
+      "file": "5db7dc1339fc73479c309071.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 0.2048201858997345,
+      "candidate_ai": 0.3242321312427521
+    },
+    {
+      "file": "228c2b61dbd32959becf54d9.png",
+      "label": "real",
+      "source": "commercial_matched",
+      "baseline_ai": 0.01461093220859766,
+      "candidate_ai": 0.44039231538772583
+    },
+    {
+      "file": "aeade8b1041fd25584b639ad.png",
+      "label": "real",
+      "source": "hdrplus",
+      "baseline_ai": 0.0033901443239301443,
+      "candidate_ai": 0.20916081964969635
+    },
+    {
+      "file": "d0fbc1c64d8046b89303cbae.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 0.44036662578582764,
+      "candidate_ai": 0.30114737153053284
+    },
+    {
+      "file": "dcd6f25b053e132a1f81e337.png",
+      "label": "real",
+      "source": "commercial_matched",
+      "baseline_ai": 0.5736566185951233,
+      "candidate_ai": 0.6228447556495667
+    },
+    {
+      "file": "b089affedddfd948acb34b42.png",
+      "label": "real",
+      "source": "openfake_challenge",
+      "baseline_ai": 0.7209682464599609,
+      "candidate_ai": 0.6340267062187195
+    },
+    {
+      "file": "dfccf1628e42d4fd8a936f15.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 3.648208803497255e-05,
+      "candidate_ai": 0.3512899875640869
+    },
+    {
+      "file": "21a837f59a7b4421b16d458c.png",
+      "label": "real",
+      "source": "commercial_matched",
+      "baseline_ai": 0.07932523638010025,
+      "candidate_ai": 0.24533432722091675
+    },
+    {
+      "file": "d194222f54799fb3be2b22f9.png",
+      "label": "real",
+      "source": "hdrplus",
+      "baseline_ai": 0.9977510571479797,
+      "candidate_ai": 0.38895684480667114
+    },
+    {
+      "file": "bb607724f0f26166cdf97b56.png",
+      "label": "real",
+      "source": "openfake_challenge",
+      "baseline_ai": 3.6011315387440845e-06,
+      "candidate_ai": 0.11449721455574036
+    },
+    {
+      "file": "6a2ab6f961df403f709ca41e.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 0.5686620473861694,
+      "candidate_ai": 0.8078193664550781
+    },
+    {
+      "file": "608f7ed9d537384ad704831a.png",
+      "label": "real",
+      "source": "hdrplus",
+      "baseline_ai": 0.9831777215003967,
+      "candidate_ai": 0.4666328728199005
+    },
+    {
+      "file": "d37a4bd5841b57e29b16fd39.png",
+      "label": "real",
+      "source": "openfake_challenge",
+      "baseline_ai": 0.7878184914588928,
+      "candidate_ai": 0.330349862575531
+    },
+    {
+      "file": "ed6f617ee1506e548a316e81.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 0.09548281133174896,
+      "candidate_ai": 0.3896048963069916
+    },
+    {
+      "file": "df4c472925f7315bc05e7495.png",
+      "label": "real",
+      "source": "hdrplus",
+      "baseline_ai": 0.007573412731289864,
+      "candidate_ai": 0.6324938535690308
+    },
+    {
+      "file": "d3642aba3cf085e37205f9e1.png",
+      "label": "real",
+      "source": "openfake_challenge",
+      "baseline_ai": 0.01364206988364458,
+      "candidate_ai": 0.49660345911979675
+    },
+    {
+      "file": "2d71f0832a21e0f0f53f7bd7.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 0.40769609808921814,
+      "candidate_ai": 0.42941009998321533
+    },
+    {
+      "file": "125631c25c406a45c87bdf0d.png",
+      "label": "real",
+      "source": "commercial_matched",
+      "baseline_ai": 0.9850674867630005,
+      "candidate_ai": 0.7864288091659546
+    },
+    {
+      "file": "511a018087c7c65713b2ddbe.png",
+      "label": "real",
+      "source": "hdrplus",
+      "baseline_ai": 0.0013874340802431107,
+      "candidate_ai": 0.5353012084960938
+    },
+    {
+      "file": "c7372ac5f4cf6bad94e21cf3.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 0.26985129714012146,
+      "candidate_ai": 0.44312041997909546
+    },
+    {
+      "file": "6d61270f0f97a5229f41e817.png",
+      "label": "real",
+      "source": "commercial_matched",
+      "baseline_ai": 0.4048740267753601,
+      "candidate_ai": 0.3709090054035187
+    },
+    {
+      "file": "92d05556574898b097ba7c14.png",
+      "label": "real",
+      "source": "hdrplus",
+      "baseline_ai": 0.04512501880526543,
+      "candidate_ai": 0.4365406334400177
+    },
+    {
+      "file": "2cdfb072f2b3a8f3a4c43666.png",
+      "label": "real",
+      "source": "openfake_challenge",
+      "baseline_ai": 0.11572755873203278,
+      "candidate_ai": 0.4614962935447693
+    },
+    {
+      "file": "2c326547cc517d60a4197b56.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 0.00020390663121361285,
+      "candidate_ai": 0.5557999610900879
+    },
+    {
+      "file": "e1562d0d9a62ffd5dec1aa46.png",
+      "label": "real",
+      "source": "commercial_matched",
+      "baseline_ai": 0.021279148757457733,
+      "candidate_ai": 0.3994462192058563
+    },
+    {
+      "file": "13e05f23b59799c9b235bd01.png",
+      "label": "real",
+      "source": "hdrplus",
+      "baseline_ai": 0.0066862571984529495,
+      "candidate_ai": 0.381228506565094
+    },
+    {
+      "file": "ed94ee4c9a4814f5160c5d36.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 0.22314560413360596,
+      "candidate_ai": 0.47228506207466125
+    },
+    {
+      "file": "a0db4716be07d7ecffdb3517.png",
+      "label": "real",
+      "source": "commercial_matched",
+      "baseline_ai": 0.00015778988017700613,
+      "candidate_ai": 0.512071430683136
+    },
+    {
+      "file": "f8b4e0e61dafef6c481ac292.png",
+      "label": "real",
+      "source": "hdrplus",
+      "baseline_ai": 0.8687199354171753,
+      "candidate_ai": 0.3934517502784729
+    },
+    {
+      "file": "1fbd8ed3fd101f10152958e1.png",
+      "label": "real",
+      "source": "openfake_challenge",
+      "baseline_ai": 0.02328113280236721,
+      "candidate_ai": 0.28490394353866577
+    },
+    {
+      "file": "a1a21522c94a2bc490116abd.png",
+      "label": "real",
+      "source": "synthclic",
+      "baseline_ai": 0.9766969680786133,
+      "candidate_ai": 0.37515828013420105
+    }
+  ],
+  "app_examples": [
+    {
+      "file": "city.jpg",
+      "baseline_ai": 0.7416059970855713,
+      "candidate_ai": 0.38502225279808044
+    },
+    {
+      "file": "desert.jpg",
+      "baseline_ai": 0.16229303181171417,
+      "candidate_ai": 0.5526637434959412
+    },
+    {
+      "file": "dog.jpg",
+      "baseline_ai": 0.0008244742639362812,
+      "candidate_ai": 0.4253508448600769
+    },
+    {
+      "file": "ocean.jpg",
+      "baseline_ai": 0.0013189680175855756,
+      "candidate_ai": 0.6866392493247986
+    },
+    {
+      "file": "portrait.jpg",
+      "baseline_ai": 0.1260475367307663,
+      "candidate_ai": 0.3537650406360626
+    },
+    {
+      "file": "summit.jpg",
+      "baseline_ai": 0.023077134042978287,
+      "candidate_ai": 0.5464828610420227
+    }
+  ]
+}

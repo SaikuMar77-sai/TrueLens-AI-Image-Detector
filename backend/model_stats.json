@@ -1,0 +1,22 @@
+{
+    "overall_accuracy": 93.85,
+    "overall_loss": 0.1969,
+    "model_name": "VGG16 + Transfer Learning",
+    "architecture": "VGG16 (ImageNet) + GlobalAvgPool + Dense(512) + Dense(256)",
+    "dataset": "6000 Images (3000 AI + 3000 Real)",
+    "total_images_trained": 5662,
+    "total_images_validated": 1415,
+    "image_size": "224 x 224",
+    "classes": [
+        "ai",
+        "real"
+    ],
+    "ai_precision": 93.42,
+    "ai_recall": 94.34,
+    "ai_f1_score": 93.88,
+    "ai_support": 707,
+    "real_precision": 94.29,
+    "real_recall": 93.36,
+    "real_f1_score": 93.83,
+    "real_support": 708
+}

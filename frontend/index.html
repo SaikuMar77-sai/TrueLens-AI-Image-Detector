@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrueLens — AI Image Detector</title>
+  <meta name="description" content="Upload or paste a photo to compare AI-generated and real image scores with TrueLens.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="lens" viewBox="0 0 32 32">
+      <path d="M3 11V8a5 5 0 0 1 5-5h3m10 0h3a5 5 0 0 1 5 5v3m0 10v3a5 5 0 0 1-5 5h-3m-10 0H8a5 5 0 0 1-5-5v-3" stroke-width="3.2"/>
+      <circle cx="16" cy="16" r="7" stroke-width="3.2"/>
+      <circle cx="18" cy="14" r="1.8" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="clock" viewBox="0 0 24 24">
+      <path d="M3 11a9 9 0 1 1 2.2 7M3 5v6h6m3-4v5l3 2"/>
+    </symbol>
+    <symbol id="upload" viewBox="0 0 24 24">
+      <path d="M12 16V3m-5 5 5-5 5 5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>
+    </symbol>
+    <symbol id="clipboard" viewBox="0 0 24 24">
+      <rect x="8" y="3" width="8" height="4" rx="1.5"/>
+      <path d="M8 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/>
+    </symbol>
+    <symbol id="lock" viewBox="0 0 24 24">
+      <rect x="5" y="10" width="14" height="11" rx="2.5"/>
+      <path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v1"/>
+    </symbol>
+    <symbol id="chart" viewBox="0 0 24 24">
+      <path d="M4 4v14a2 2 0 0 0 2 2h14M9 15v-4m5 4V4m5 11V8"/>
+    </symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></symbol>
+  </svg>
+
+  <header>
+    <div class="topbar">
+      <a class="brand" href="#detect"><svg aria-hidden="true"><use href="#lens"/></svg>TrueLens</a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#detect" aria-current="location">Detector</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button class="history-button" id="openHistory" aria-haspopup="dialog">
+        <svg aria-hidden="true"><use href="#clock"/></svg>History
+      </button>
+      <button class="icon-button" id="menuButton" aria-label="Navigation menu" aria-expanded="false" aria-controls="navigation">
+        <svg aria-hidden="true"><use href="#menu"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="detect" aria-labelledby="headline">
+      <h1 id="headline"><span>AI</span> Image Detector</h1>
+      <p class="intro">Check if an image is a real photo or AI‑generated.</p>
+      <div class="detector">
+        <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp" hidden>
+        <div id="dropZone">
+          <div class="photos" aria-hidden="true">
+            <img src="images/desert.jpg" alt="">
+            <img src="images/summit.jpg" alt="">
+            <img src="images/ocean.jpg" alt="">
+          </div>
+          <h2>Drag &amp; drop your image here</h2>
+          <p class="formats">JPG, PNG or WebP</p>
+          <div class="actions">
+            <button class="primary" id="uploadButton">
+              <svg aria-hidden="true"><use href="#upload"/></svg>Upload image
+            </button>
+            <button class="secondary" id="pasteButton">
+              <svg aria-hidden="true"><use href="#clipboard"/></svg>Paste image
+            </button>
+          </div>
+        </div>
+
+        <div id="workspace" hidden>
+          <figure>
+            <div class="preview"><img id="previewImg" alt="Selected image"></div>
+            <figcaption><span id="previewName"></span><span id="fileDetails"></span></figcaption>
+          </figure>
+          <div class="analysis">
+            <p class="caption">Image analysis</p>
+            <h2 id="statusBadge" role="status" tabindex="-1">Ready to analyze</h2>
+            <p id="description">Analyze this image to compare the two model scores.</p>
+            <div id="scores" hidden>
+              <div class="score"><span>AI-generated</span><strong id="aiPct"></strong></div>
+              <progress id="aiBar" aria-label="AI-generated score" max="100"></progress>
+              <div class="score"><span>Real photo</span><strong id="realPct"></strong></div>
+              <progress id="realBar" aria-label="Real photo score" max="100"></progress>
+            </div>
+            <div class="actions">
+              <button class="primary" id="detectBtn">Analyze image</button>
+              <button class="secondary" id="resetBtn">Remove</button>
+            </div>
+          </div>
+        </div>
+        <p id="error" role="alert" hidden></p>
+        <div class="card-footer">
+          <div class="examples">
+            <span>Try an example</span>
+            <button aria-label="Try portrait"><img src="images/portrait.jpg" alt=""></button>
+            <button aria-label="Try city skyline"><img src="images/city.jpg" alt=""></button>
+            <button aria-label="Try golden retriever"><img src="images/dog.jpg" alt=""></button>
+            <button aria-label="Try mountain"><img src="images/summit.jpg" alt=""></button>
+          </div>
+          <a class="privacy" href="#privacy"><svg aria-hidden="true"><use href="#lock"/></svg>Images aren’t stored</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="info" id="how" aria-labelledby="howTitle">
+      <h2 id="howTitle">How it works</h2>
+      <div class="steps">
+        <div>
+          <svg aria-hidden="true"><use href="#upload"/></svg>
+          <h3>Choose an image</h3>
+          <p>Upload a file, drop it into the detector, or paste an image from your clipboard.</p>
+        </div>
+        <div>
+          <svg aria-hidden="true"><use href="#lens"/></svg>
+          <h3>Analyze the image</h3>
+          <p>When you select Analyze image, a VGG16 model looks for visual patterns it learned from photos and AI images.</p>
+        </div>
+        <div>
+          <svg aria-hidden="true"><use href="#chart"/></svg>
+          <h3>Compare the scores</h3>
+          <p>See which category the model favors. If the scores are close, the model has little preference.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="info" id="faq" aria-labelledby="faqTitle">
+      <h2 id="faqTitle">Frequently asked questions</h2>
+      <details>
+        <summary>Can the detector prove an image is real?</summary>
+        <p>No. The scores describe the model’s prediction. It can misclassify genuine photos and AI images, even with a high score. Check the original source before drawing conclusions.</p>
+      </details>
+      <details id="privacy">
+        <summary>What happens to my images?</summary>
+        <p>Your image goes to the prediction server when you choose Analyze image. The app processes it without saving a copy. History keeps only filenames and scores in this tab until you clear it or reload the page.</p>
+      </details>
+      <details>
+        <summary>Why can the same photo get different scores?</summary>
+        <p>Resizing, filters, screenshots and compression can change the patterns the detector sees. Use the original file when possible.</p>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="#detect"><svg aria-hidden="true"><use href="#lens"/></svg>TrueLens</a>
+    <a href="#detect">Back to detector ↑</a>
+  </footer>
+
+  <dialog id="history" aria-labelledby="historyTitle">
+    <div class="dialog-heading">
+      <h2 id="historyTitle">Analysis history</h2>
+      <button class="icon-button" aria-label="Close history" id="closeHistory"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <p id="historyNote"></p>
+    <ul id="entries"></ul>
+    <button class="secondary" id="clearHistory">Clear history</button>
+  </dialog>
+</body>
+</html>
