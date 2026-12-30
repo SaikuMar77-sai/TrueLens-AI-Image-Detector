@@ -1,8 +1,10 @@
 # TrueLens
 
-TrueLens is a local web app that estimates whether an image is AI generated or a real photograph. Upload, drag and drop, or paste a JPG, PNG, or WebP image to see the model's two scores.
+AI-generated images are becoming more realistic, making it difficult to distinguish them from real images. TrueLens addresses this problem by using deep learning to classify an uploaded image as real or AI-generated.
 
-The detector can misclassify images. Its scores are model outputs, not proof of an image's origin.
+The project uses VGG16 transfer learning to identify visual patterns in images. The model was trained on the CIFAKE dataset and integrated with a Flask web application, where users can upload an image and view its predicted class.
+
+Technologies: Python, Flask, VGG16, TensorFlow/Keras and CIFAKE dataset.
 
 ## Screenshots
 
