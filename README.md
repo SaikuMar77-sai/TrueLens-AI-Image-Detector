@@ -26,6 +26,15 @@ The detector can misclassify images. Its scores are model outputs, not proof of 
 - Review completed analyses in the current browser tab.
 - Use the responsive interface on desktop and mobile.
 
+## Tech stack
+
+| Layer | Technology | Role |
+| --- | --- | --- |
+| Frontend | HTML, CSS, JavaScript | Responsive interface, image uploads, and result display |
+| Backend | Python, Flask, Flask-CORS | Local prediction API |
+| Model | TensorFlow/Keras, VGG16 | Image classification |
+| Image processing | Pillow, NumPy | RGB conversion, resizing, and model input preparation |
+
 ## Run locally
 
 You need 64-bit Python 3.11, pip, and a browser. The pinned TensorFlow 2.15 package supports Python 3.9–3.11. If your default `python` is 3.8, install Python 3.11 first. Run these commands from the repository root. [TensorFlow 2.15 package requirements](https://pypi.org/project/tensorflow/2.15.0/)
